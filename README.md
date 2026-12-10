@@ -27,7 +27,8 @@ To Show how disease burden, child mortality, healthcare spending, schooling and 
 ## Skills Demonstrated
 Power BI Desktop · DAX · Data cleaning · Data modelling · KPI and chart design · Interactive dashboards
 
-## Screenshot [Dashboard]()
+## Screenshot 
+![Dashboard_screenshot](https://github.com/mayankchandel1106/Life_Expectancy_Project_Analysis/blob/main/life_expectancy_project_Screenshot.jpg)
 ## About Me
 
 **Mayank Singh Chandel**: Data Analyst | MIS Analyst, Delhi, India
